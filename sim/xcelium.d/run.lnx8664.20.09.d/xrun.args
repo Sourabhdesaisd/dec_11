@@ -1,0 +1,22 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-uvm
+-sv
+-timescale
+1ps/1fs
+-f
+files.f
+-top
+top_tb
++UVM_TESTNAME=usb_phy_suspend_resume_gap_test
++USB_SPEED=2
++PACKETS=500
+-svseed
+1
+-access
++rwc
+-l
+usb_phy_suspend_resume_gap_test_speed2_seed1.log

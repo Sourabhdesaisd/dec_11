@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(12Mar2023:16:34:01):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_hs_reset_chirp_gap_test +USB_SPEED=2 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_hs_reset_chirp_gap_test_speed2_seed1.log )
+s2::(12Mar2023:16:36:16):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_hs_reset_chirp_gap_test +USB_SPEED=2 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_hs_reset_chirp_gap_test_speed2_seed1.log )
+s3::(12Mar2023:16:36:20):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_hs_reset_chirp_fallback_test +USB_SPEED=2 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_hs_reset_chirp_fallback_test_speed2_seed1.log )
+s4::(12Mar2023:16:36:27):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_suspend_resume_gap_test +USB_SPEED=0 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_suspend_resume_gap_test_speed0_seed1.log )
+s5::(12Mar2023:16:37:01):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_suspend_resume_gap_test +USB_SPEED=1 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_suspend_resume_gap_test_speed1_seed1.log )
+s6::(12Mar2023:16:37:36):( xrun -64bit -uvm -sv -timescale 1ps/1fs -f files.f -top top_tb +UVM_TESTNAME=usb_phy_suspend_resume_gap_test +USB_SPEED=2 +PACKETS=500 -svseed 1 -access +rwc -l usb_phy_suspend_resume_gap_test_speed2_seed1.log )
